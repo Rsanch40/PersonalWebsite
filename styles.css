@@ -8,7 +8,7 @@ html {
 
 body {
     margin: 0;
-    background: #f3f2f0;
+    background: #0f0f8a;
     color: #171717;
     font-family: Manrope, Arial, sans-serif;
     -webkit-font-smoothing: antialiased
@@ -168,10 +168,12 @@ footer h2 span {
 
 .visual {
     height: 430px;
+    max-width: 50%;
     position: relative;
     overflow: hidden;
-    display: grid;
-    place-items: center
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .visual label {
@@ -191,38 +193,10 @@ footer h2 span {
     color: #777
 }
 
-.vinyl {
+.personalwebsite {
     background: #dcd9d3
 }
 
-.record {
-    width: 285px;
-    height: 285px;
-    border-radius: 50%;
-    background: repeating-radial-gradient(circle, #242424 0 2px, #383838 3px 4px, #242424 5px 7px);
-    box-shadow: 0 25px 50px #0002;
-    display: grid;
-    place-items: center;
-    animation: spin 18s linear infinite
-}
-
-.record div {
-    width: 86px;
-    height: 86px;
-    border-radius: 50%;
-    background: #b4a18b;
-    border: 5px solid #292929
-}
-
-.record div:after {
-    content: '';
-    display: block;
-    width: 6px;
-    height: 6px;
-    background: #eee;
-    border-radius: 50%;
-    margin: 35px
-}
 
 .outthere {
     background: #c8d1c5
@@ -266,6 +240,7 @@ footer h2 span {
 .sheet {
     width: 48%;
     height: 75%;
+    border: 2px solid red;
     background: #eeeae3;
     padding: 32px 38px;
     display: flex;
@@ -525,9 +500,6 @@ footer h2 {
         text-align: left
     }
 
-    .visual {
-        height: 300px
-    }
 
     .record {
         width: 220px;
@@ -549,11 +521,6 @@ footer h2 {
         padding: 25px
     }
 
-    .sheet {
-        width: 70%;
-        height: 72%;
-        padding: 25px
-    }
 
     .project {
         margin-bottom: 55px
@@ -611,6 +578,16 @@ footer h2 {
         order: 3;
         width: 100%
     } */
+}
+
+.projectImage {
+    width: 40%;
+    height: auto;
+    max-width: 300px;
+    min-width: 180px;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid red;
 }
 
 .contact-icon {
